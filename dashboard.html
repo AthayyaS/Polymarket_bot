@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="refresh" content="20">
+<title>Polymarket Dashboard</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: #0f0f14; color: #e0e0e0; padding: 24px; }
+  h1 { font-size: 20px; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .market { font-size: 13px; color: #888; margin-bottom: 20px; }
+  .status-bar { background: #1a1a24; border-radius: 8px; padding: 10px 16px; font-size: 12px; color: #666; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #00cc66; display: inline-block; margin-right: 8px; }
+  .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px; }
+  .card { background: #1a1a24; border-radius: 10px; padding: 16px 18px; }
+  .card-label { font-size: 11px; color: #555; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+  .card-value { font-size: 28px; font-weight: 600; }
+  .section { background: #1a1a24; border-radius: 10px; padding: 16px 18px; margin-bottom: 16px; }
+  .section-title { font-size: 11px; color: #555; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { text-align: left; color: #444; font-weight: 400; font-size: 11px; padding: 4px 10px; border-bottom: 1px solid #222; text-transform: uppercase; letter-spacing: 0.5px; }
+  td { padding: 10px 10px; border-bottom: 1px solid #16161e; }
+  .book-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .book-item { text-align: center; }
+  .book-label { font-size: 11px; color: #555; margin-bottom: 4px; }
+  .book-value { font-size: 22px; font-weight: 600; }
+  .status-text { font-size: 13px; color: #888; }
+</style>
+</head>
+<body>
+
+<h1>Polymarket Paper Trading</h1>
+<p class="market">Will the price of Bitcoin be above $66,000 on March 29?</p>
+
+<div class="status-bar">
+  <span><span class="dot"></span>Running · Cycle 958 · Auto-refreshes every 20 seconds</span>
+  <span>Last update: 16:31:12</span>
+</div>
+
+<div class="cards">
+  <div class="card">
+    <div class="card-label">Total Capital</div>
+    <div class="card-value" style="color:#ffffff">$10.00</div>
+  </div>
+  <div class="card">
+    <div class="card-label">Cash Available</div>
+    <div class="card-value" style="color:#4488ff">$-0.0050</div>
+  </div>
+  <div class="card">
+    <div class="card-label">Total P&L</div>
+    <div class="card-value" style="color:#00cc66">$+0.0000</div>
+  </div>
+  <div class="card">
+    <div class="card-label">Open Positions</div>
+    <div class="card-value" style="color:#ffffff">1</div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Live Order Book</div>
+  <div class="book-grid">
+    <div class="book-item">
+      <div class="book-label">Best Bid</div>
+      <div class="book-value" style="color:#00cc66">0.0000</div>
+    </div>
+    <div class="book-item">
+      <div class="book-label">Best Ask</div>
+      <div class="book-value" style="color:#ff4466">0.0000</div>
+    </div>
+    <div class="book-item">
+      <div class="book-label">Mid Price</div>
+      <div class="book-value" style="color:#ffffff">0.0000</div>
+    </div>
+    <div class="book-item">
+      <div class="book-label">Spread</div>
+      <div class="book-value" style="color:#ffcc00">0.0000</div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Open Positions</div>
+  <table>
+    <tr>
+      <th>Side</th><th>Entry Price</th><th>Current Price</th>
+      <th>Shares</th><th>Cost</th><th>Unrealized P&L</th><th>Time</th>
+    </tr>
+    
+            <tr>
+                <td>YES</td>
+                <td>0.9990</td>
+                <td>0.9990</td>
+                <td>5.01</td>
+                <td>$5.0050</td>
+                <td style="color:#00cc66">$+0.0000</td>
+                <td>11:07:40</td>
+            </tr>
+  </table>
+</div>
+
+<div class="section">
+  <div class="section-title">Trade History (last 10)</div>
+  <table>
+    <tr><th>Time</th><th>Action</th><th>Shares</th><th>Price</th><th>P&L</th></tr>
+    
+            <tr>
+                <td>11:07:40</td>
+                <td style="color:#00cc66">BUY</td>
+                <td>5.01</td>
+                <td>0.9990</td>
+                <td style="color:#666">—</td>
+            </tr>
+  </table>
+</div>
+
+<div class="section">
+  <div class="section-title">Bot Status</div>
+  <p class="status-text">Waiting for order book data...</p>
+</div>
+
+</body>
+</html>
